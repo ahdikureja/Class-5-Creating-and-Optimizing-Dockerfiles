@@ -1,9 +1,9 @@
 # Class-5-Creating-and-Optimizing-Dockerfiles
 # Flask + PostgreSQL with Docker Compose
 
-This is my Class 5 project for the Plus W IT & Japanese Language course (supported by AOTS and OEC). The goal was to take a simple Flask visit-counter app, connect it to a PostgreSQL database using Docker Compose, shrink the image with a multi-stage Dockerfile, and make sure the database doesn't lose data when containers get restarted.
+The goal here was to take a simple Flask visit-counter app, connect it to a PostgreSQL database using Docker Compose, shrink the image with a multi-stage Dockerfile, and make sure the database doesn't lose data when containers get restarted.
 
-I built and tested this on an AWS EC2 `t3.small` Ubuntu instance.
+I built and tested this on an AWS EC2 Ubuntu instance.
 
 ## How It Works
 
